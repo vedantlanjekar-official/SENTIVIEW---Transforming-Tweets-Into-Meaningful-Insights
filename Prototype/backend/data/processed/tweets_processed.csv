@@ -1,0 +1,401 @@
+id,date,raw_tweet,likes,retweets,cleaned_tweet,hashtags,sentiment_score,sentiment_label
+1,2024-04-15,Sketching a dashboard layout for tweet analytics next sprint.,241,263,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+2,2024-02-27,Comparing two CSV loaders for a small ETL task this afternoon.,590,18,two for a small task this afternoon,,0.0,neutral
+3,2024-04-28,Notes from today's lecture on evaluation metrics and baseline models.,660,119,from today s lecture on evaluation metrics and,,0.0,neutral
+4,2024-04-01,Reading about pandas merge strategies again for the data science course.,253,137,reading about merge again for the data science course,,0.0,neutral
+5,2024-03-19,Sketching a dashboard layout for tweet analytics next sprint.,99,239,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+6,2024-04-18,Solid progress on the NLP pipeline; metrics look strong this week.,712,38,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+7,2024-03-02,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,118,130,the step silently half the terrible,,-0.4767,negative
+8,2024-03-27,Notes from today's lecture on evaluation metrics and baseline models.,475,45,from today s lecture on evaluation metrics and,,0.0,neutral
+9,2024-02-04,Comparing two CSV loaders for a small ETL task this afternoon.,189,236,two for a small task this afternoon,,0.0,neutral
+10,2024-04-25,Poor error handling in the notebook; wasted hours debugging.,100,189,poor error handling in the notebook wasted,,-0.8402,negative
+11,2024-03-15,Loving this #datascience tutorial — great explanations and clean #python code.,621,149,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+12,2024-04-03,teamjames nailed that ML project presentation. Inspiring work.,114,117,that project presentation inspiring work,,0.4215,positive
+13,2024-02-25,Notes from today's lecture on evaluation metrics and baseline models.,536,45,from today s lecture on evaluation metrics and,,0.0,neutral
+14,2024-04-14,Sketching a dashboard layout for tweet analytics next sprint.,554,276,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+15,2024-01-09,This dataset documentation is a mess — cancel my subscription to bad examples.,48,194,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+16,2024-01-14,Reviewing date parsing quirks across time zones in the dataset.,138,95,date across time in the,,0.0,neutral
+17,2024-03-01,Sketching a dashboard layout for tweet analytics next sprint.,635,124,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+18,2024-03-28,This dataset documentation is a mess — cancel my subscription to bad examples.,405,217,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+19,2024-04-07,teamjames nailed that ML project presentation. Inspiring work.,97,215,that project presentation inspiring work,,0.4215,positive
+20,2024-02-22,Reading about pandas merge strategies again for the data science course.,793,138,reading about merge again for the data science course,,0.0,neutral
+21,2024-03-18,Notes from today's lecture on evaluation metrics and baseline models.,211,90,from today s lecture on evaluation metrics and,,0.0,neutral
+22,2024-03-07,Excellent workshop on experiment tracking and reproducible research.,3,197,excellent workshop on experiment and reproducible research,,0.5719,positive
+23,2024-04-25,This dataset documentation is a mess — cancel my subscription to bad examples.,739,197,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+24,2024-03-19,teamjames nailed that ML project presentation. Inspiring work.,13,179,that project presentation inspiring work,,0.4215,positive
+25,2024-02-20,Solid progress on the NLP pipeline; metrics look strong this week.,442,21,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+26,2024-04-26,teamjames nailed that ML project presentation. Inspiring work.,794,141,that project presentation inspiring work,,0.4215,positive
+27,2024-01-13,Reviewing date parsing quirks across time zones in the dataset.,462,184,date across time in the,,0.0,neutral
+28,2024-04-28,Comparing two CSV loaders for a small ETL task this afternoon.,467,285,two for a small task this afternoon,,0.0,neutral
+29,2024-01-19,Reading about pandas merge strategies again for the data science course.,310,157,reading about merge again for the data science course,,0.0,neutral
+30,2024-02-04,Notes from today's lecture on evaluation metrics and baseline models.,101,102,from today s lecture on evaluation metrics and,,0.0,neutral
+31,2024-04-08,Reviewing date parsing quirks across time zones in the dataset.,458,166,date across time in the,,0.0,neutral
+32,2024-03-29,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,717,53,fantastic kernel today really clear feature engineering,,0.7574,positive
+33,2024-04-26,Sketching a dashboard layout for tweet analytics next sprint.,72,27,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+34,2024-03-30,Loving this #datascience tutorial — great explanations and clean #python code.,704,203,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+35,2024-03-17,Solid progress on the NLP pipeline; metrics look strong this week.,332,295,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+36,2024-02-11,Sketching a dashboard layout for tweet analytics next sprint.,428,253,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+37,2024-01-01,Notes from today's lecture on evaluation metrics and baseline models.,132,175,from today s lecture on evaluation metrics and,,0.0,neutral
+38,2024-01-15,Disappointed with the hype around that model — results do not match claims.,497,12,disappointed with the around that model do not match,,-0.4767,negative
+39,2024-02-05,This dataset documentation is a mess — cancel my subscription to bad examples.,145,296,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+40,2024-01-05,Loving this #datascience tutorial — great explanations and clean #python code.,218,134,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+41,2024-03-01,Sketching a dashboard layout for tweet analytics next sprint.,577,86,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+42,2024-04-03,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,40,267,the step silently half the terrible,,-0.4767,negative
+43,2024-04-25,Comparing two CSV loaders for a small ETL task this afternoon.,357,223,two for a small task this afternoon,,0.0,neutral
+44,2024-02-28,Disappointed with the hype around that model — results do not match claims.,475,224,disappointed with the around that model do not match,,-0.4767,negative
+45,2024-04-15,Disappointed with the hype around that model — results do not match claims.,105,83,disappointed with the around that model do not match,,-0.4767,negative
+46,2024-04-28,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,235,297,fantastic kernel today really clear feature engineering,,0.7574,positive
+47,2024-04-13,Poor error handling in the notebook; wasted hours debugging.,274,135,poor error handling in the notebook wasted,,-0.8402,negative
+48,2024-02-25,That benchmark comparison feels misleading; what a liar in the marketing copy.,530,159,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+49,2024-02-09,Reading about pandas merge strategies again for the data science course.,781,225,reading about merge again for the data science course,,0.0,neutral
+50,2024-04-27,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,668,197,fantastic kernel today really clear feature engineering,,0.7574,positive
+51,2024-01-30,Excellent workshop on experiment tracking and reproducible research.,151,51,excellent workshop on experiment and reproducible research,,0.5719,positive
+52,2024-02-19,Notes from today's lecture on evaluation metrics and baseline models.,14,90,from today s lecture on evaluation metrics and,,0.0,neutral
+53,2024-01-09,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,41,108,the step silently half the terrible,,-0.4767,negative
+54,2024-04-05,Sketching a dashboard layout for tweet analytics next sprint.,476,284,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+55,2024-03-18,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,125,214,the step silently half the terrible,,-0.4767,negative
+56,2024-01-11,Excellent workshop on experiment tracking and reproducible research.,185,109,excellent workshop on experiment and reproducible research,,0.5719,positive
+57,2024-01-27,Loving this #datascience tutorial — great explanations and clean #python code.,677,220,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+58,2024-03-07,Reading about pandas merge strategies again for the data science course.,699,221,reading about merge again for the data science course,,0.0,neutral
+59,2024-03-05,Disappointed with the hype around that model — results do not match claims.,671,118,disappointed with the around that model do not match,,-0.4767,negative
+60,2024-04-06,This dataset documentation is a mess — cancel my subscription to bad examples.,202,120,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+61,2024-02-01,teamjames nailed that ML project presentation. Inspiring work.,495,268,that project presentation inspiring work,,0.4215,positive
+62,2024-04-20,Disappointed with the hype around that model — results do not match claims.,488,168,disappointed with the around that model do not match,,-0.4767,negative
+63,2024-02-23,That benchmark comparison feels misleading; what a liar in the marketing copy.,148,44,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+64,2024-04-08,Notes from today's lecture on evaluation metrics and baseline models.,442,215,from today s lecture on evaluation metrics and,,0.0,neutral
+65,2024-01-29,Poor error handling in the notebook; wasted hours debugging.,420,176,poor error handling in the notebook wasted,,-0.8402,negative
+66,2024-01-05,Loving this #datascience tutorial — great explanations and clean #python code.,316,152,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+67,2024-01-07,Notes from today's lecture on evaluation metrics and baseline models.,601,217,from today s lecture on evaluation metrics and,,0.0,neutral
+68,2024-02-14,Reviewing date parsing quirks across time zones in the dataset.,542,272,date across time in the,,0.0,neutral
+69,2024-04-24,Solid progress on the NLP pipeline; metrics look strong this week.,426,99,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+70,2024-01-06,Reviewing date parsing quirks across time zones in the dataset.,580,125,date across time in the,,0.0,neutral
+71,2024-02-14,Sketching a dashboard layout for tweet analytics next sprint.,610,56,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+72,2024-01-14,teamjames nailed that ML project presentation. Inspiring work.,453,194,that project presentation inspiring work,,0.4215,positive
+73,2024-04-21,teamjames nailed that ML project presentation. Inspiring work.,214,120,that project presentation inspiring work,,0.4215,positive
+74,2024-03-22,Poor error handling in the notebook; wasted hours debugging.,606,102,poor error handling in the notebook wasted,,-0.8402,negative
+75,2024-04-01,Solid progress on the NLP pipeline; metrics look strong this week.,574,208,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+76,2024-03-26,That benchmark comparison feels misleading; what a liar in the marketing copy.,786,122,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+77,2024-03-19,teamjames nailed that ML project presentation. Inspiring work.,119,139,that project presentation inspiring work,,0.4215,positive
+78,2024-04-02,Reviewing date parsing quirks across time zones in the dataset.,335,132,date across time in the,,0.0,neutral
+79,2024-01-01,Sketching a dashboard layout for tweet analytics next sprint.,739,77,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+80,2024-04-13,Comparing two CSV loaders for a small ETL task this afternoon.,411,37,two for a small task this afternoon,,0.0,neutral
+81,2024-03-29,This dataset documentation is a mess — cancel my subscription to bad examples.,754,248,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+82,2024-03-29,Solid progress on the NLP pipeline; metrics look strong this week.,9,27,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+83,2024-02-17,Disappointed with the hype around that model — results do not match claims.,28,97,disappointed with the around that model do not match,,-0.4767,negative
+84,2024-04-06,This dataset documentation is a mess — cancel my subscription to bad examples.,636,200,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+85,2024-02-15,Solid progress on the NLP pipeline; metrics look strong this week.,286,39,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+86,2024-01-06,Loving this #datascience tutorial — great explanations and clean #python code.,416,196,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+87,2024-04-18,Disappointed with the hype around that model — results do not match claims.,342,219,disappointed with the around that model do not match,,-0.4767,negative
+88,2024-01-29,Reading about pandas merge strategies again for the data science course.,326,198,reading about merge again for the data science course,,0.0,neutral
+89,2024-01-13,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,751,91,the step silently half the terrible,,-0.4767,negative
+90,2024-03-15,That benchmark comparison feels misleading; what a liar in the marketing copy.,75,5,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+91,2024-01-29,Loving this #datascience tutorial — great explanations and clean #python code.,617,266,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+92,2024-04-12,Poor error handling in the notebook; wasted hours debugging.,711,97,poor error handling in the notebook wasted,,-0.8402,negative
+93,2024-02-23,Reading about pandas merge strategies again for the data science course.,525,241,reading about merge again for the data science course,,0.0,neutral
+94,2024-01-01,This dataset documentation is a mess — cancel my subscription to bad examples.,316,59,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+95,2024-04-24,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,128,48,the step silently half the terrible,,-0.4767,negative
+96,2024-03-02,Poor error handling in the notebook; wasted hours debugging.,546,233,poor error handling in the notebook wasted,,-0.8402,negative
+97,2024-02-01,Poor error handling in the notebook; wasted hours debugging.,375,281,poor error handling in the notebook wasted,,-0.8402,negative
+98,2024-03-22,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,119,258,fantastic kernel today really clear feature engineering,,0.7574,positive
+99,2024-03-04,Poor error handling in the notebook; wasted hours debugging.,287,225,poor error handling in the notebook wasted,,-0.8402,negative
+100,2024-01-04,teamjames nailed that ML project presentation. Inspiring work.,769,74,that project presentation inspiring work,,0.4215,positive
+101,2024-04-01,Reading about pandas merge strategies again for the data science course.,212,273,reading about merge again for the data science course,,0.0,neutral
+102,2024-02-18,Excellent workshop on experiment tracking and reproducible research.,142,200,excellent workshop on experiment and reproducible research,,0.5719,positive
+103,2024-03-24,That benchmark comparison feels misleading; what a liar in the marketing copy.,545,51,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+104,2024-04-17,Reading about pandas merge strategies again for the data science course.,159,38,reading about merge again for the data science course,,0.0,neutral
+105,2024-03-14,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,735,261,fantastic kernel today really clear feature engineering,,0.7574,positive
+106,2024-03-21,Sketching a dashboard layout for tweet analytics next sprint.,687,82,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+107,2024-01-31,Notes from today's lecture on evaluation metrics and baseline models.,786,229,from today s lecture on evaluation metrics and,,0.0,neutral
+108,2024-01-29,Reading about pandas merge strategies again for the data science course.,730,41,reading about merge again for the data science course,,0.0,neutral
+109,2024-02-19,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,195,84,fantastic kernel today really clear feature engineering,,0.7574,positive
+110,2024-04-12,This dataset documentation is a mess — cancel my subscription to bad examples.,169,85,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+111,2024-03-03,That benchmark comparison feels misleading; what a liar in the marketing copy.,274,84,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+112,2024-02-11,Reviewing date parsing quirks across time zones in the dataset.,375,202,date across time in the,,0.0,neutral
+113,2024-04-03,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,703,274,fantastic kernel today really clear feature engineering,,0.7574,positive
+114,2024-04-12,Excellent workshop on experiment tracking and reproducible research.,586,273,excellent workshop on experiment and reproducible research,,0.5719,positive
+115,2024-04-18,Poor error handling in the notebook; wasted hours debugging.,515,222,poor error handling in the notebook wasted,,-0.8402,negative
+116,2024-02-05,Notes from today's lecture on evaluation metrics and baseline models.,702,60,from today s lecture on evaluation metrics and,,0.0,neutral
+117,2024-03-26,teamjames nailed that ML project presentation. Inspiring work.,516,288,that project presentation inspiring work,,0.4215,positive
+118,2024-03-11,This dataset documentation is a mess — cancel my subscription to bad examples.,303,162,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+119,2024-02-23,Reading about pandas merge strategies again for the data science course.,330,163,reading about merge again for the data science course,,0.0,neutral
+120,2024-02-17,Reviewing date parsing quirks across time zones in the dataset.,413,210,date across time in the,,0.0,neutral
+121,2024-01-14,Notes from today's lecture on evaluation metrics and baseline models.,71,230,from today s lecture on evaluation metrics and,,0.0,neutral
+122,2024-02-02,Poor error handling in the notebook; wasted hours debugging.,593,285,poor error handling in the notebook wasted,,-0.8402,negative
+123,2024-03-06,Loving this #datascience tutorial — great explanations and clean #python code.,522,174,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+124,2024-04-16,Sketching a dashboard layout for tweet analytics next sprint.,584,183,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+125,2024-04-13,Poor error handling in the notebook; wasted hours debugging.,427,223,poor error handling in the notebook wasted,,-0.8402,negative
+126,2024-01-23,Reading about pandas merge strategies again for the data science course.,626,76,reading about merge again for the data science course,,0.0,neutral
+127,2024-03-22,Loving this #datascience tutorial — great explanations and clean #python code.,759,92,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+128,2024-01-11,Excellent workshop on experiment tracking and reproducible research.,455,187,excellent workshop on experiment and reproducible research,,0.5719,positive
+129,2024-03-22,Loving this #datascience tutorial — great explanations and clean #python code.,355,19,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+130,2024-02-11,Excellent workshop on experiment tracking and reproducible research.,83,96,excellent workshop on experiment and reproducible research,,0.5719,positive
+131,2024-02-23,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,622,215,fantastic kernel today really clear feature engineering,,0.7574,positive
+132,2024-03-27,Comparing two CSV loaders for a small ETL task this afternoon.,723,292,two for a small task this afternoon,,0.0,neutral
+133,2024-02-20,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,559,155,fantastic kernel today really clear feature engineering,,0.7574,positive
+134,2024-04-06,Notes from today's lecture on evaluation metrics and baseline models.,692,119,from today s lecture on evaluation metrics and,,0.0,neutral
+135,2024-03-05,Comparing two CSV loaders for a small ETL task this afternoon.,688,132,two for a small task this afternoon,,0.0,neutral
+136,2024-04-29,teamjames nailed that ML project presentation. Inspiring work.,638,205,that project presentation inspiring work,,0.4215,positive
+137,2024-03-17,Loving this #datascience tutorial — great explanations and clean #python code.,402,163,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+138,2024-02-05,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,79,6,fantastic kernel today really clear feature engineering,,0.7574,positive
+139,2024-04-03,Reviewing date parsing quirks across time zones in the dataset.,2,161,date across time in the,,0.0,neutral
+140,2024-02-18,This dataset documentation is a mess — cancel my subscription to bad examples.,163,120,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+141,2024-03-05,Sketching a dashboard layout for tweet analytics next sprint.,344,210,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+142,2024-01-17,teamjames nailed that ML project presentation. Inspiring work.,594,262,that project presentation inspiring work,,0.4215,positive
+143,2024-01-15,Reading about pandas merge strategies again for the data science course.,364,288,reading about merge again for the data science course,,0.0,neutral
+144,2024-03-09,Sketching a dashboard layout for tweet analytics next sprint.,18,183,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+145,2024-01-23,teamjames nailed that ML project presentation. Inspiring work.,168,108,that project presentation inspiring work,,0.4215,positive
+146,2024-04-29,Reading about pandas merge strategies again for the data science course.,783,133,reading about merge again for the data science course,,0.0,neutral
+147,2024-04-12,Poor error handling in the notebook; wasted hours debugging.,790,52,poor error handling in the notebook wasted,,-0.8402,negative
+148,2024-03-25,That benchmark comparison feels misleading; what a liar in the marketing copy.,301,280,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+149,2024-03-29,Notes from today's lecture on evaluation metrics and baseline models.,643,254,from today s lecture on evaluation metrics and,,0.0,neutral
+150,2024-03-12,Excellent workshop on experiment tracking and reproducible research.,575,256,excellent workshop on experiment and reproducible research,,0.5719,positive
+151,2024-01-08,Comparing two CSV loaders for a small ETL task this afternoon.,745,98,two for a small task this afternoon,,0.0,neutral
+152,2024-02-17,This dataset documentation is a mess — cancel my subscription to bad examples.,710,96,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+153,2024-02-29,Reviewing date parsing quirks across time zones in the dataset.,502,256,date across time in the,,0.0,neutral
+154,2024-04-19,Loving this #datascience tutorial — great explanations and clean #python code.,315,163,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+155,2024-01-27,This dataset documentation is a mess — cancel my subscription to bad examples.,501,211,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+156,2024-02-29,Poor error handling in the notebook; wasted hours debugging.,255,146,poor error handling in the notebook wasted,,-0.8402,negative
+157,2024-02-11,Sketching a dashboard layout for tweet analytics next sprint.,278,132,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+158,2024-01-17,Poor error handling in the notebook; wasted hours debugging.,486,189,poor error handling in the notebook wasted,,-0.8402,negative
+159,2024-01-13,Reviewing date parsing quirks across time zones in the dataset.,457,243,date across time in the,,0.0,neutral
+160,2024-02-13,Loving this #datascience tutorial — great explanations and clean #python code.,464,100,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+161,2024-01-10,Notes from today's lecture on evaluation metrics and baseline models.,307,242,from today s lecture on evaluation metrics and,,0.0,neutral
+162,2024-01-09,Solid progress on the NLP pipeline; metrics look strong this week.,327,73,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+163,2024-02-12,Disappointed with the hype around that model — results do not match claims.,8,120,disappointed with the around that model do not match,,-0.4767,negative
+164,2024-01-25,Sketching a dashboard layout for tweet analytics next sprint.,481,273,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+165,2024-03-07,Notes from today's lecture on evaluation metrics and baseline models.,460,286,from today s lecture on evaluation metrics and,,0.0,neutral
+166,2024-01-03,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,748,277,the step silently half the terrible,,-0.4767,negative
+167,2024-02-06,This dataset documentation is a mess — cancel my subscription to bad examples.,403,94,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+168,2024-02-24,Sketching a dashboard layout for tweet analytics next sprint.,374,252,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+169,2024-04-25,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,54,280,the step silently half the terrible,,-0.4767,negative
+170,2024-03-17,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,157,293,fantastic kernel today really clear feature engineering,,0.7574,positive
+171,2024-04-15,Reviewing date parsing quirks across time zones in the dataset.,270,6,date across time in the,,0.0,neutral
+172,2024-02-11,Excellent workshop on experiment tracking and reproducible research.,301,223,excellent workshop on experiment and reproducible research,,0.5719,positive
+173,2024-02-23,teamjames nailed that ML project presentation. Inspiring work.,290,299,that project presentation inspiring work,,0.4215,positive
+174,2024-02-20,teamjames nailed that ML project presentation. Inspiring work.,315,229,that project presentation inspiring work,,0.4215,positive
+175,2024-04-16,Notes from today's lecture on evaluation metrics and baseline models.,615,69,from today s lecture on evaluation metrics and,,0.0,neutral
+176,2024-04-25,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,104,228,fantastic kernel today really clear feature engineering,,0.7574,positive
+177,2024-04-25,Comparing two CSV loaders for a small ETL task this afternoon.,265,31,two for a small task this afternoon,,0.0,neutral
+178,2024-03-31,Loving this #datascience tutorial — great explanations and clean #python code.,130,144,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+179,2024-03-01,teamjames nailed that ML project presentation. Inspiring work.,246,187,that project presentation inspiring work,,0.4215,positive
+180,2024-03-05,Loving this #datascience tutorial — great explanations and clean #python code.,547,136,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+181,2024-04-27,Loving this #datascience tutorial — great explanations and clean #python code.,37,209,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+182,2024-02-04,Loving this #datascience tutorial — great explanations and clean #python code.,271,72,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+183,2024-02-11,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,18,181,the step silently half the terrible,,-0.4767,negative
+184,2024-04-17,Disappointed with the hype around that model — results do not match claims.,763,193,disappointed with the around that model do not match,,-0.4767,negative
+185,2024-02-16,Excellent workshop on experiment tracking and reproducible research.,581,190,excellent workshop on experiment and reproducible research,,0.5719,positive
+186,2024-01-29,Comparing two CSV loaders for a small ETL task this afternoon.,194,86,two for a small task this afternoon,,0.0,neutral
+187,2024-03-08,Comparing two CSV loaders for a small ETL task this afternoon.,158,91,two for a small task this afternoon,,0.0,neutral
+188,2024-02-09,Loving this #datascience tutorial — great explanations and clean #python code.,79,77,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+189,2024-04-16,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,378,138,fantastic kernel today really clear feature engineering,,0.7574,positive
+190,2024-04-19,That benchmark comparison feels misleading; what a liar in the marketing copy.,602,175,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+191,2024-02-06,That benchmark comparison feels misleading; what a liar in the marketing copy.,467,108,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+192,2024-03-04,This dataset documentation is a mess — cancel my subscription to bad examples.,704,122,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+193,2024-04-28,Poor error handling in the notebook; wasted hours debugging.,275,85,poor error handling in the notebook wasted,,-0.8402,negative
+194,2024-03-30,Reading about pandas merge strategies again for the data science course.,222,65,reading about merge again for the data science course,,0.0,neutral
+195,2024-01-26,teamjames nailed that ML project presentation. Inspiring work.,382,197,that project presentation inspiring work,,0.4215,positive
+196,2024-03-11,Excellent workshop on experiment tracking and reproducible research.,161,244,excellent workshop on experiment and reproducible research,,0.5719,positive
+197,2024-03-15,Reviewing date parsing quirks across time zones in the dataset.,780,87,date across time in the,,0.0,neutral
+198,2024-03-19,Reviewing date parsing quirks across time zones in the dataset.,148,258,date across time in the,,0.0,neutral
+199,2024-01-04,Comparing two CSV loaders for a small ETL task this afternoon.,383,171,two for a small task this afternoon,,0.0,neutral
+200,2024-02-05,Sketching a dashboard layout for tweet analytics next sprint.,417,50,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+201,2024-04-12,Sketching a dashboard layout for tweet analytics next sprint.,45,109,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+202,2024-01-29,This dataset documentation is a mess — cancel my subscription to bad examples.,374,2,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+203,2024-02-05,Poor error handling in the notebook; wasted hours debugging.,363,11,poor error handling in the notebook wasted,,-0.8402,negative
+204,2024-02-08,Poor error handling in the notebook; wasted hours debugging.,207,100,poor error handling in the notebook wasted,,-0.8402,negative
+205,2024-01-22,Disappointed with the hype around that model — results do not match claims.,102,136,disappointed with the around that model do not match,,-0.4767,negative
+206,2024-01-19,Solid progress on the NLP pipeline; metrics look strong this week.,36,239,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+207,2024-02-11,teamjames nailed that ML project presentation. Inspiring work.,6,40,that project presentation inspiring work,,0.4215,positive
+208,2024-04-14,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,385,251,the step silently half the terrible,,-0.4767,negative
+209,2024-01-01,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,71,70,fantastic kernel today really clear feature engineering,,0.7574,positive
+210,2024-02-03,That benchmark comparison feels misleading; what a liar in the marketing copy.,767,41,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+211,2024-01-08,teamjames nailed that ML project presentation. Inspiring work.,195,209,that project presentation inspiring work,,0.4215,positive
+212,2024-03-08,Notes from today's lecture on evaluation metrics and baseline models.,522,232,from today s lecture on evaluation metrics and,,0.0,neutral
+213,2024-01-31,Solid progress on the NLP pipeline; metrics look strong this week.,538,181,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+214,2024-04-05,Reviewing date parsing quirks across time zones in the dataset.,396,34,date across time in the,,0.0,neutral
+215,2024-03-11,Disappointed with the hype around that model — results do not match claims.,706,34,disappointed with the around that model do not match,,-0.4767,negative
+216,2024-04-04,That benchmark comparison feels misleading; what a liar in the marketing copy.,88,117,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+217,2024-03-17,Comparing two CSV loaders for a small ETL task this afternoon.,187,135,two for a small task this afternoon,,0.0,neutral
+218,2024-02-22,Sketching a dashboard layout for tweet analytics next sprint.,201,299,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+219,2024-04-13,Disappointed with the hype around that model — results do not match claims.,108,85,disappointed with the around that model do not match,,-0.4767,negative
+220,2024-02-27,Solid progress on the NLP pipeline; metrics look strong this week.,235,57,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+221,2024-04-23,Reading about pandas merge strategies again for the data science course.,250,283,reading about merge again for the data science course,,0.0,neutral
+222,2024-04-29,Notes from today's lecture on evaluation metrics and baseline models.,611,46,from today s lecture on evaluation metrics and,,0.0,neutral
+223,2024-03-11,Reviewing date parsing quirks across time zones in the dataset.,241,7,date across time in the,,0.0,neutral
+224,2024-03-21,Reading about pandas merge strategies again for the data science course.,701,126,reading about merge again for the data science course,,0.0,neutral
+225,2024-01-31,Solid progress on the NLP pipeline; metrics look strong this week.,618,120,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+226,2024-04-07,Solid progress on the NLP pipeline; metrics look strong this week.,721,185,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+227,2024-03-21,Sketching a dashboard layout for tweet analytics next sprint.,84,263,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+228,2024-04-18,Reading about pandas merge strategies again for the data science course.,787,279,reading about merge again for the data science course,,0.0,neutral
+229,2024-02-02,Comparing two CSV loaders for a small ETL task this afternoon.,491,86,two for a small task this afternoon,,0.0,neutral
+230,2024-04-04,Comparing two CSV loaders for a small ETL task this afternoon.,785,294,two for a small task this afternoon,,0.0,neutral
+231,2024-02-26,Reviewing date parsing quirks across time zones in the dataset.,283,189,date across time in the,,0.0,neutral
+232,2024-01-23,Excellent workshop on experiment tracking and reproducible research.,762,20,excellent workshop on experiment and reproducible research,,0.5719,positive
+233,2024-01-21,This dataset documentation is a mess — cancel my subscription to bad examples.,470,281,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+234,2024-03-08,Reading about pandas merge strategies again for the data science course.,57,41,reading about merge again for the data science course,,0.0,neutral
+235,2024-02-08,Loving this #datascience tutorial — great explanations and clean #python code.,328,176,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+236,2024-01-13,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,110,237,the step silently half the terrible,,-0.4767,negative
+237,2024-02-21,Disappointed with the hype around that model — results do not match claims.,753,74,disappointed with the around that model do not match,,-0.4767,negative
+238,2024-03-19,Comparing two CSV loaders for a small ETL task this afternoon.,243,81,two for a small task this afternoon,,0.0,neutral
+239,2024-02-08,Comparing two CSV loaders for a small ETL task this afternoon.,177,142,two for a small task this afternoon,,0.0,neutral
+240,2024-04-24,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,442,265,the step silently half the terrible,,-0.4767,negative
+241,2024-04-03,Reviewing date parsing quirks across time zones in the dataset.,340,67,date across time in the,,0.0,neutral
+242,2024-03-02,Loving this #datascience tutorial — great explanations and clean #python code.,77,199,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+243,2024-04-22,teamjames nailed that ML project presentation. Inspiring work.,653,135,that project presentation inspiring work,,0.4215,positive
+244,2024-02-21,Disappointed with the hype around that model — results do not match claims.,676,33,disappointed with the around that model do not match,,-0.4767,negative
+245,2024-01-17,Notes from today's lecture on evaluation metrics and baseline models.,594,213,from today s lecture on evaluation metrics and,,0.0,neutral
+246,2024-01-05,Solid progress on the NLP pipeline; metrics look strong this week.,493,249,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+247,2024-04-22,Reviewing date parsing quirks across time zones in the dataset.,322,172,date across time in the,,0.0,neutral
+248,2024-04-25,Solid progress on the NLP pipeline; metrics look strong this week.,433,52,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+249,2024-03-29,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,416,46,the step silently half the terrible,,-0.4767,negative
+250,2024-01-13,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,132,127,fantastic kernel today really clear feature engineering,,0.7574,positive
+251,2024-02-05,Loving this #datascience tutorial — great explanations and clean #python code.,65,151,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+252,2024-01-05,Poor error handling in the notebook; wasted hours debugging.,202,165,poor error handling in the notebook wasted,,-0.8402,negative
+253,2024-01-07,This dataset documentation is a mess — cancel my subscription to bad examples.,363,73,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+254,2024-01-30,Disappointed with the hype around that model — results do not match claims.,128,150,disappointed with the around that model do not match,,-0.4767,negative
+255,2024-03-09,Notes from today's lecture on evaluation metrics and baseline models.,85,88,from today s lecture on evaluation metrics and,,0.0,neutral
+256,2024-01-08,Disappointed with the hype around that model — results do not match claims.,681,205,disappointed with the around that model do not match,,-0.4767,negative
+257,2024-04-28,Disappointed with the hype around that model — results do not match claims.,299,238,disappointed with the around that model do not match,,-0.4767,negative
+258,2024-02-24,Reviewing date parsing quirks across time zones in the dataset.,467,195,date across time in the,,0.0,neutral
+259,2024-02-01,Comparing two CSV loaders for a small ETL task this afternoon.,419,0,two for a small task this afternoon,,0.0,neutral
+260,2024-03-02,Reading about pandas merge strategies again for the data science course.,588,297,reading about merge again for the data science course,,0.0,neutral
+261,2024-04-04,Reading about pandas merge strategies again for the data science course.,591,7,reading about merge again for the data science course,,0.0,neutral
+262,2024-02-07,This dataset documentation is a mess — cancel my subscription to bad examples.,236,299,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+263,2024-01-06,Comparing two CSV loaders for a small ETL task this afternoon.,678,9,two for a small task this afternoon,,0.0,neutral
+264,2024-01-07,This dataset documentation is a mess — cancel my subscription to bad examples.,297,154,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+265,2024-04-12,Comparing two CSV loaders for a small ETL task this afternoon.,668,31,two for a small task this afternoon,,0.0,neutral
+266,2024-01-14,That benchmark comparison feels misleading; what a liar in the marketing copy.,323,28,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+267,2024-03-17,This dataset documentation is a mess — cancel my subscription to bad examples.,88,205,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+268,2024-02-16,Notes from today's lecture on evaluation metrics and baseline models.,608,218,from today s lecture on evaluation metrics and,,0.0,neutral
+269,2024-04-03,Comparing two CSV loaders for a small ETL task this afternoon.,24,35,two for a small task this afternoon,,0.0,neutral
+270,2024-01-08,Reading about pandas merge strategies again for the data science course.,617,292,reading about merge again for the data science course,,0.0,neutral
+271,2024-04-17,Sketching a dashboard layout for tweet analytics next sprint.,34,96,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+272,2024-03-24,Notes from today's lecture on evaluation metrics and baseline models.,165,95,from today s lecture on evaluation metrics and,,0.0,neutral
+273,2024-02-23,Solid progress on the NLP pipeline; metrics look strong this week.,482,89,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+274,2024-01-25,Reviewing date parsing quirks across time zones in the dataset.,753,138,date across time in the,,0.0,neutral
+275,2024-04-27,Sketching a dashboard layout for tweet analytics next sprint.,326,53,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+276,2024-02-06,Reading about pandas merge strategies again for the data science course.,96,127,reading about merge again for the data science course,,0.0,neutral
+277,2024-02-28,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,186,62,fantastic kernel today really clear feature engineering,,0.7574,positive
+278,2024-02-17,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,716,15,fantastic kernel today really clear feature engineering,,0.7574,positive
+279,2024-01-28,Reviewing date parsing quirks across time zones in the dataset.,581,110,date across time in the,,0.0,neutral
+280,2024-02-19,Reading about pandas merge strategies again for the data science course.,80,201,reading about merge again for the data science course,,0.0,neutral
+281,2024-01-19,Reviewing date parsing quirks across time zones in the dataset.,307,228,date across time in the,,0.0,neutral
+282,2024-01-01,Loving this #datascience tutorial — great explanations and clean #python code.,211,106,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+283,2024-02-04,Excellent workshop on experiment tracking and reproducible research.,142,97,excellent workshop on experiment and reproducible research,,0.5719,positive
+284,2024-01-14,Sketching a dashboard layout for tweet analytics next sprint.,677,236,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+285,2024-02-19,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,494,204,fantastic kernel today really clear feature engineering,,0.7574,positive
+286,2024-04-13,Excellent workshop on experiment tracking and reproducible research.,143,249,excellent workshop on experiment and reproducible research,,0.5719,positive
+287,2024-01-20,Reviewing date parsing quirks across time zones in the dataset.,520,271,date across time in the,,0.0,neutral
+288,2024-01-01,Reviewing date parsing quirks across time zones in the dataset.,330,246,date across time in the,,0.0,neutral
+289,2024-01-14,Reviewing date parsing quirks across time zones in the dataset.,49,280,date across time in the,,0.0,neutral
+290,2024-03-01,Excellent workshop on experiment tracking and reproducible research.,359,124,excellent workshop on experiment and reproducible research,,0.5719,positive
+291,2024-02-02,Loving this #datascience tutorial — great explanations and clean #python code.,148,118,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+292,2024-02-28,This dataset documentation is a mess — cancel my subscription to bad examples.,196,96,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+293,2024-01-04,Comparing two CSV loaders for a small ETL task this afternoon.,703,70,two for a small task this afternoon,,0.0,neutral
+294,2024-02-09,Sketching a dashboard layout for tweet analytics next sprint.,568,224,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+295,2024-02-19,Excellent workshop on experiment tracking and reproducible research.,107,214,excellent workshop on experiment and reproducible research,,0.5719,positive
+296,2024-02-21,Solid progress on the NLP pipeline; metrics look strong this week.,681,240,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+297,2024-03-07,Loving this #datascience tutorial — great explanations and clean #python code.,459,50,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+298,2024-04-03,Sketching a dashboard layout for tweet analytics next sprint.,699,147,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+299,2024-02-26,Comparing two CSV loaders for a small ETL task this afternoon.,597,66,two for a small task this afternoon,,0.0,neutral
+300,2024-04-10,Reading about pandas merge strategies again for the data science course.,271,267,reading about merge again for the data science course,,0.0,neutral
+301,2024-03-04,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,427,80,fantastic kernel today really clear feature engineering,,0.7574,positive
+302,2024-02-01,Reviewing date parsing quirks across time zones in the dataset.,424,43,date across time in the,,0.0,neutral
+303,2024-01-28,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,575,170,fantastic kernel today really clear feature engineering,,0.7574,positive
+304,2024-02-08,Loving this #datascience tutorial — great explanations and clean #python code.,198,263,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+305,2024-03-12,Comparing two CSV loaders for a small ETL task this afternoon.,266,274,two for a small task this afternoon,,0.0,neutral
+306,2024-01-30,Comparing two CSV loaders for a small ETL task this afternoon.,195,28,two for a small task this afternoon,,0.0,neutral
+307,2024-04-19,Reviewing date parsing quirks across time zones in the dataset.,236,97,date across time in the,,0.0,neutral
+308,2024-02-27,teamjames nailed that ML project presentation. Inspiring work.,129,46,that project presentation inspiring work,,0.4215,positive
+309,2024-04-13,Comparing two CSV loaders for a small ETL task this afternoon.,29,92,two for a small task this afternoon,,0.0,neutral
+310,2024-03-22,That benchmark comparison feels misleading; what a liar in the marketing copy.,752,160,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+311,2024-02-10,Notes from today's lecture on evaluation metrics and baseline models.,59,84,from today s lecture on evaluation metrics and,,0.0,neutral
+312,2024-01-28,Sketching a dashboard layout for tweet analytics next sprint.,710,20,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+313,2024-03-30,teamjames nailed that ML project presentation. Inspiring work.,2,153,that project presentation inspiring work,,0.4215,positive
+314,2024-02-09,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,621,15,the step silently half the terrible,,-0.4767,negative
+315,2024-01-30,This dataset documentation is a mess — cancel my subscription to bad examples.,262,68,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+316,2024-04-21,Loving this #datascience tutorial — great explanations and clean #python code.,414,0,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+317,2024-02-27,Loving this #datascience tutorial — great explanations and clean #python code.,225,26,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+318,2024-01-06,That benchmark comparison feels misleading; what a liar in the marketing copy.,392,130,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+319,2024-02-29,Comparing two CSV loaders for a small ETL task this afternoon.,361,255,two for a small task this afternoon,,0.0,neutral
+320,2024-02-25,Disappointed with the hype around that model — results do not match claims.,423,232,disappointed with the around that model do not match,,-0.4767,negative
+321,2024-04-13,Poor error handling in the notebook; wasted hours debugging.,314,29,poor error handling in the notebook wasted,,-0.8402,negative
+322,2024-03-26,That benchmark comparison feels misleading; what a liar in the marketing copy.,429,10,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+323,2024-01-23,Excellent workshop on experiment tracking and reproducible research.,660,101,excellent workshop on experiment and reproducible research,,0.5719,positive
+324,2024-01-19,This dataset documentation is a mess — cancel my subscription to bad examples.,347,195,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+325,2024-03-13,This dataset documentation is a mess — cancel my subscription to bad examples.,289,224,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+326,2024-01-06,That benchmark comparison feels misleading; what a liar in the marketing copy.,105,246,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+327,2024-02-08,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,287,102,the step silently half the terrible,,-0.4767,negative
+328,2024-01-17,Sketching a dashboard layout for tweet analytics next sprint.,100,50,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+329,2024-01-03,Sketching a dashboard layout for tweet analytics next sprint.,146,7,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+330,2024-04-20,Notes from today's lecture on evaluation metrics and baseline models.,761,44,from today s lecture on evaluation metrics and,,0.0,neutral
+331,2024-01-11,This dataset documentation is a mess — cancel my subscription to bad examples.,71,19,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+332,2024-01-02,Comparing two CSV loaders for a small ETL task this afternoon.,385,258,two for a small task this afternoon,,0.0,neutral
+333,2024-04-21,Poor error handling in the notebook; wasted hours debugging.,667,80,poor error handling in the notebook wasted,,-0.8402,negative
+334,2024-01-23,Comparing two CSV loaders for a small ETL task this afternoon.,762,246,two for a small task this afternoon,,0.0,neutral
+335,2024-04-07,Reading about pandas merge strategies again for the data science course.,117,165,reading about merge again for the data science course,,0.0,neutral
+336,2024-01-04,Poor error handling in the notebook; wasted hours debugging.,130,161,poor error handling in the notebook wasted,,-0.8402,negative
+337,2024-01-19,That benchmark comparison feels misleading; what a liar in the marketing copy.,298,136,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+338,2024-01-14,Solid progress on the NLP pipeline; metrics look strong this week.,443,245,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+339,2024-03-25,Notes from today's lecture on evaluation metrics and baseline models.,767,13,from today s lecture on evaluation metrics and,,0.0,neutral
+340,2024-03-15,teamjames nailed that ML project presentation. Inspiring work.,166,27,that project presentation inspiring work,,0.4215,positive
+341,2024-02-27,Excellent workshop on experiment tracking and reproducible research.,131,127,excellent workshop on experiment and reproducible research,,0.5719,positive
+342,2024-01-29,Excellent workshop on experiment tracking and reproducible research.,202,118,excellent workshop on experiment and reproducible research,,0.5719,positive
+343,2024-01-11,teamjames nailed that ML project presentation. Inspiring work.,699,163,that project presentation inspiring work,,0.4215,positive
+344,2024-03-09,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,24,221,fantastic kernel today really clear feature engineering,,0.7574,positive
+345,2024-01-28,Loving this #datascience tutorial — great explanations and clean #python code.,304,176,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+346,2024-03-11,Solid progress on the NLP pipeline; metrics look strong this week.,95,77,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+347,2024-03-23,Sketching a dashboard layout for tweet analytics next sprint.,125,98,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+348,2024-04-11,Poor error handling in the notebook; wasted hours debugging.,733,225,poor error handling in the notebook wasted,,-0.8402,negative
+349,2024-02-29,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,1,60,fantastic kernel today really clear feature engineering,,0.7574,positive
+350,2024-01-01,Solid progress on the NLP pipeline; metrics look strong this week.,257,151,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+351,2024-02-03,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,732,161,the step silently half the terrible,,-0.4767,negative
+352,2024-04-12,Reviewing date parsing quirks across time zones in the dataset.,486,225,date across time in the,,0.0,neutral
+353,2024-03-04,Comparing two CSV loaders for a small ETL task this afternoon.,57,214,two for a small task this afternoon,,0.0,neutral
+354,2024-03-15,Notes from today's lecture on evaluation metrics and baseline models.,372,139,from today s lecture on evaluation metrics and,,0.0,neutral
+355,2024-02-24,Sketching a dashboard layout for tweet analytics next sprint.,776,92,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+356,2024-01-20,Notes from today's lecture on evaluation metrics and baseline models.,320,110,from today s lecture on evaluation metrics and,,0.0,neutral
+357,2024-04-17,Solid progress on the NLP pipeline; metrics look strong this week.,422,123,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+358,2024-04-02,That benchmark comparison feels misleading; what a liar in the marketing copy.,425,65,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+359,2024-04-29,Solid progress on the NLP pipeline; metrics look strong this week.,528,187,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+360,2024-04-12,Reading about pandas merge strategies again for the data science course.,149,62,reading about merge again for the data science course,,0.0,neutral
+361,2024-02-04,Reviewing date parsing quirks across time zones in the dataset.,671,194,date across time in the,,0.0,neutral
+362,2024-01-31,Comparing two CSV loaders for a small ETL task this afternoon.,790,225,two for a small task this afternoon,,0.0,neutral
+363,2024-01-30,Sketching a dashboard layout for tweet analytics next sprint.,114,288,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+364,2024-04-20,This dataset documentation is a mess — cancel my subscription to bad examples.,654,35,this documentation is a mess cancel my subscription to bad,,-0.7906,negative
+365,2024-03-07,That benchmark comparison feels misleading; what a liar in the marketing copy.,653,227,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+366,2024-02-24,Reading about pandas merge strategies again for the data science course.,593,25,reading about merge again for the data science course,,0.0,neutral
+367,2024-04-26,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,296,101,the step silently half the terrible,,-0.4767,negative
+368,2024-03-13,teamjames nailed that ML project presentation. Inspiring work.,375,52,that project presentation inspiring work,,0.4215,positive
+369,2024-04-19,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,671,48,fantastic kernel today really clear feature engineering,,0.7574,positive
+370,2024-04-28,Excellent workshop on experiment tracking and reproducible research.,122,52,excellent workshop on experiment and reproducible research,,0.5719,positive
+371,2024-01-10,Loving this #datascience tutorial — great explanations and clean #python code.,662,13,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+372,2024-02-13,That benchmark comparison feels misleading; what a liar in the marketing copy.,736,246,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+373,2024-03-29,Disappointed with the hype around that model — results do not match claims.,545,18,disappointed with the around that model do not match,,-0.4767,negative
+374,2024-04-07,teamjames nailed that ML project presentation. Inspiring work.,273,119,that project presentation inspiring work,,0.4215,positive
+375,2024-01-18,Excellent workshop on experiment tracking and reproducible research.,447,209,excellent workshop on experiment and reproducible research,,0.5719,positive
+376,2024-02-08,Reviewing date parsing quirks across time zones in the dataset.,40,297,date across time in the,,0.0,neutral
+377,2024-03-06,Comparing two CSV loaders for a small ETL task this afternoon.,745,256,two for a small task this afternoon,,0.0,neutral
+378,2024-04-05,Sketching a dashboard layout for tweet analytics next sprint.,273,41,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+379,2024-01-14,Solid progress on the NLP pipeline; metrics look strong this week.,45,296,solid progress on the pipeline metrics look strong this week,,0.7717,positive
+380,2024-03-13,That benchmark comparison feels misleading; what a liar in the marketing copy.,635,196,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+381,2024-02-05,Excellent workshop on experiment tracking and reproducible research.,526,53,excellent workshop on experiment and reproducible research,,0.5719,positive
+382,2024-01-26,Poor error handling in the notebook; wasted hours debugging.,498,134,poor error handling in the notebook wasted,,-0.8402,negative
+383,2024-03-02,Sketching a dashboard layout for tweet analytics next sprint.,43,275,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+384,2024-02-19,Poor error handling in the notebook; wasted hours debugging.,600,117,poor error handling in the notebook wasted,,-0.8402,negative
+385,2024-03-17,Notes from today's lecture on evaluation metrics and baseline models.,509,55,from today s lecture on evaluation metrics and,,0.0,neutral
+386,2024-02-08,Comparing two CSV loaders for a small ETL task this afternoon.,634,262,two for a small task this afternoon,,0.0,neutral
+387,2024-04-08,teamjames nailed that ML project presentation. Inspiring work.,661,285,that project presentation inspiring work,,0.4215,positive
+388,2024-01-10,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,169,292,the step silently half the terrible,,-0.4767,negative
+389,2024-04-13,Loving this #datascience tutorial — great explanations and clean #python code.,168,286,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+390,2024-01-04,Notes from today's lecture on evaluation metrics and baseline models.,739,261,from today s lecture on evaluation metrics and,,0.0,neutral
+391,2024-03-29,Notes from today's lecture on evaluation metrics and baseline models.,424,136,from today s lecture on evaluation metrics and,,0.0,neutral
+392,2024-02-11,Loving this #datascience tutorial — great explanations and clean #python code.,350,57,loving this tutorial great and clean python code,"datascience,python",0.8934,positive
+393,2024-02-16,Fantastic Kaggle kernel today; really clear feature engineering walkthrough.,229,185,fantastic kernel today really clear feature engineering,,0.7574,positive
+394,2024-01-03,Reading about pandas merge strategies again for the data science course.,511,66,reading about merge again for the data science course,,0.0,neutral
+395,2024-03-25,Frustrated: the preprocessing step silently drops half the rows. Terrible UX.,603,141,the step silently half the terrible,,-0.4767,negative
+396,2024-01-20,That benchmark comparison feels misleading; what a liar in the marketing copy.,1,196,that comparison misleading what a liar in the marketing copy,,-0.5719,negative
+397,2024-03-20,teamjames nailed that ML project presentation. Inspiring work.,442,283,that project presentation inspiring work,,0.4215,positive
+398,2024-03-28,Notes from today's lecture on evaluation metrics and baseline models.,794,86,from today s lecture on evaluation metrics and,,0.0,neutral
+399,2024-04-11,Sketching a dashboard layout for tweet analytics next sprint.,224,75,sketching a dashboard layout for tweet analytics next sprint,,0.0,neutral
+400,2024-03-25,Reviewing date parsing quirks across time zones in the dataset.,224,220,date across time in the,,0.0,neutral

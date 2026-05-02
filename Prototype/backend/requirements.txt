@@ -1,0 +1,9 @@
+pandas==2.2.3
+# NumPy 2.x can break older SciPy installs on the same Python (NLTK imports SciPy).
+numpy==1.26.4
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+nltk==3.9.1
+python-dotenv==1.1.0
+pydantic==2.11.4
+
